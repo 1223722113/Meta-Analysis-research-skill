@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Office / Temporary locks
+~$*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local private primary PDFs & transient visual checks
+sources/*.pdf
+sources/paywalled_figs/
+outputs/*_visual_check.pdf
+outputs/check_*.png
